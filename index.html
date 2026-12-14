@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarberShop | Barbearia</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+    <h1>BARBER<span>SHOP</span></h1>
+
+    <button class="menu-toggle" id="menuToggle">
+        ☰
+    </button>
+
+    <nav id="menu">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+</header>
+
+    <main>
+        <section id="inicio">
+            <h2>Seu estilo começa aqui.</h2>
+
+            <p>
+                Mais que uma barbearia,
+                uma experiência de estilo.
+            </p>
+
+            <a href="#" id="btnAgendamento">
+            Agendar horário
+            </a>
+        </section>
+
+        <section id="servicos">
+
+    <h2>Nossos serviços</h2>
+
+    <p>Escolha o serviço desejado.</p>
+
+        <div class="container-servicos">
+
+        <div class="card-servico">
+            <h3>Corte masculino</h3>
+            <p>Corte moderno e personalizado.</p>
+            <span>R$ 40,00</span>
+            <button onclick="selecionarServico('Corte masculino')">
+                Agendar
+            </button>
+        </div>
+
+        <div class="card-servico">
+            <h3>Barba</h3>
+            <p>Modelagem e acabamento profissional.</p>
+            <span>R$ 30,00</span>
+            <button onclick="selecionarServico('Barba')">
+                Agendar
+            </button>
+        </div>
+
+        <div class="card-servico">
+            <h3>Corte + Barba</h3>
+            <p>Uma experiência completa.</p>
+            <span>R$ 60,00</span>
+            <button onclick="selecionarServico('Corte e barba')">
+                Agendar
+            </button>
+        </div>
+
+        <div class="card-servico">
+            <h3>Sobrancelha</h3>
+            <p>Acabamento e alinhamento.</p>
+            <span>R$ 15,00</span>
+            <button onclick="selecionarServico('Sobrancelha')">
+                Agendar
+            </button>
+        </div>
+
+        </div>
+
+        </section>
+
+        <section id="equipe">
+
+    <h2>Conheça nossa equipe</h2>
+
+    <p class="descricao-equipe">
+        Profissionais especializados para cuidar do seu estilo.
+    </p>
+
+    <div class="container-equipe">
+
+        <div class="card-barbeiro">
+
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500"
+                 alt="Barbeiro Carlos">
+
+            <h3>Carlos Mendes</h3>
+
+            <p>Especialista em cortes modernos</p>
+
+        </div>
+
+        <div class="card-barbeiro">
+
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500"
+                 alt="Barbeiro Rafael">
+
+            <h3>Rafael Costa</h3>
+
+            <p>Especialista em barba e acabamento</p>
+
+        </div>
+
+        <div class="card-barbeiro">
+
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500"
+                 alt="Barbeiro Lucas">
+
+            <h3>Lucas Ferreira</h3>
+
+            <p>Especialista em degradê</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <section id="contato">
+            <h2>Entre em contato</h2>
+
+            <p>Agende seu horário com nossa equipe!</p>
+
+            <button id="btnWhatsApp">
+                Agendar pelo WhatsApp
+            </button>
+        </section>
+        <footer>
+
+    <h2>BARBER<span>SHOP</span></h2>
+
+    <p>Seu estilo começa aqui.</p>
+
+    <p>Horário de funcionamento:</p>
+
+    <p>Segunda a sábado: 09h às 20h</p>
+
+    <p>Domingo: Fechado</p>
+
+    <div class="redes-sociais">
+
+        <a href="https://www.instagram.com/" target="_blank">
+            Instagram
+        </a>
+
+        <a href="https://www.facebook.com/" target="_blank">
+            Facebook
+        </a>
+
+    </div>
+
+    <p class="direitos">
+        © 2026 BarberShop. Todos os direitos reservados.
+    </p>
+
+</footer>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

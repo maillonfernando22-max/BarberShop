@@ -1,0 +1,377 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #080808;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 25px;
+}
+
+header h1 span {
+    color: #c9a44c;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c9a44c;
+}
+
+/* Página inicial */
+#inicio {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("imagens/barbearia.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#inicio h2 {
+    font-size: 56px;
+    color: #c9a44c;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+#inicio p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#inicio a {
+    background-color: #c9a44c;
+    color: #111111;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: 2px solid #c9a44c;
+}
+
+#inicio a:hover {
+    background-color: transparent;
+    color: #c9a44c;
+    transform: scale(1.05);
+}
+
+/* Demais seções */
+section:not(#inicio) {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #e63946;
+    font-size: 32px;
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
+
+    #inicio h2 {
+        font-size: 34px;
+    }
+}
+
+/* Container dos serviços */
+
+.container-servicos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* Cartões */
+
+.card-servico {
+    background-color: #1c1c1c;
+    padding: 30px;
+    width: 250px;
+    border: 1px solid #c9a44c;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card-servico:hover {
+    transform: translateY(-10px);
+    border-color: #e0bd6c;
+    box-shadow: 0 10px 25px rgba(201, 164, 76, 0.15);
+}
+
+/* Títulos */
+
+.card-servico h3 {
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+/* Descrição */
+
+.card-servico p {
+    color: #cccccc;
+    margin-bottom: 20px;
+}
+
+/* Preços */
+
+.card-servico span {
+    display: block;
+    color: #c9a44c;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Botões */
+
+.card-servico button {
+    background-color: #c9a44c;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.card-servico button:hover {
+    background-color: #e0bd6c;
+}
+
+/* Seção da equipe */
+
+.descricao-equipe {
+    color: #cccccc;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.container-equipe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Cartões dos barbeiros */
+
+.card-barbeiro {
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #333333;
+    transition: 0.3s;
+}
+
+.card-barbeiro:hover {
+    transform: translateY(-10px);
+    border-color: #e0bd6c;
+    box-shadow: 0 10px 25px rgba(201, 164, 76, 0.15);
+}
+
+/* Fotografias */
+
+.card-barbeiro img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* Informações */
+
+.card-barbeiro h3 {
+    color: #c9a44c;
+    margin: 20px 10px 10px;
+}
+
+.card-barbeiro p {
+    color: #cccccc;
+    padding: 0 10px 25px;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+
+    .container-equipe {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .container-equipe {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Botão do menu */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #c9a44c;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Menu para celulares */
+
+@media (max-width: 600px) {
+
+    header {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        gap: 20px;
+    }
+
+    nav.ativo {
+        display: flex;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+}
+
+/* Rodapé */
+
+footer {
+    background: linear-gradient(180deg, #111111, #050505);
+    text-align: center;
+    padding: 60px 20px 25px;
+    border-top: 2px solid #c9a44c;
+}
+
+footer h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+footer h2 span {
+    color: #c9a44c;
+}
+
+footer p {
+    color: #aaaaaa;
+    margin: 12px 0;
+    font-size: 15px;
+}
+
+.redes-sociais {
+    margin: 30px 0;
+}
+
+.redes-sociais a {
+    display: inline-block;
+    color: #c9a44c;
+    text-decoration: none;
+    margin: 8px 12px;
+    padding: 10px 20px;
+    border: 1px solid #c9a44c;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.redes-sociais a:hover {
+    background-color: #c9a44c;
+    color: #111111;
+    transform: translateY(-4px);
+}
+
+.direitos {
+    font-size: 13px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+    color: #777777;
+}
+
+/* Animação da página inicial */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#inicio h2 {
+    animation: aparecer 1s ease;
+}
+
+#inicio p {
+    animation: aparecer 1.3s ease;
+}
+
+#inicio a {
+    animation: aparecer 1.6s ease;
+}
